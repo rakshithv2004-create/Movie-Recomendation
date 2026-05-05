@@ -1,0 +1,14 @@
+.agent/
+.vscode/
+docs/
+node-api/
+python-ml/__pycache__/
+*.log
+tailwind-browser.js
+gsap.min.js
+ScrollTrigger.min.js
+python-ml/.env
+node-api/.env
+.env
+.env.*
+!.env.example
